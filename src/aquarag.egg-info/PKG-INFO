@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: aquarag
+Version: 0.1.0
+Summary: Assistant documentaire RAG pour les métiers de l'eau et de l'assainissement
+Requires-Python: >=3.10

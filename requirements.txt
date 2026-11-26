@@ -1,3 +1,4 @@
 # Les dépendances sont ajoutées au fur et à mesure des étapes.
-# Étape 1 — extraction PDF
+# Étape 1 — extraction PDF et génération du corpus fictif
 pypdf>=5.0
+reportlab>=4.0
