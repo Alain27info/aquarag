@@ -22,3 +22,8 @@ data/index/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Métadonnées de packaging
+*.egg-info/
+build/
+dist/
