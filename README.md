@@ -72,7 +72,7 @@ Le RAG lui fournit, au moment de la question, les passages pertinents du corpus 
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/<votre-compte>/aquarag.git
+git clone https://github.com/Alain27info/aquarag.git
 cd aquarag
 py -3.12 -m venv .venv
 .venv\Scripts\activate          # Windows  (Linux/macOS : source .venv/bin/activate)
